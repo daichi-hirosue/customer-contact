@@ -117,7 +117,8 @@ SEARCH_CUSTOMER_COMMUNICATION_INFO_TOOL_NAME = "search_customer_communication_to
 SEARCH_CUSTOMER_COMMUNICATION_INFO_TOOL_DESCRIPTION = "顧客とのやりとりに関する情報を参照したい時に使う"
 SEARCH_WEB_INFO_TOOL_NAME = "search_web_tool"
 SEARCH_WEB_INFO_TOOL_DESCRIPTION = "自社サービス「HealthX」に関する質問で、Web検索が必要と判断した場合に使う"
-
+SEARCH_WIKIPEDIA_INFO_TOOL_NAME = "search_wikipedia_info_tool"
+SEARCH_WIKIPEDIA_INFO_TOOL_DESCRIPTION = "自社サービス「HealthX」に関する質問で、Wikipedia検索が必要と判断した場合に使う"
 
 # ==========================================
 # Slack連携関連
@@ -216,6 +217,8 @@ SYSTEM_PROMPT_NOTICE_SLACK = """
     - 【回答・対応案】について、以下の条件に従って生成してください。
         - 回答・対応案の内容と、それが良いと判断した根拠を、それぞれ3つずつ生成してください。
 
+    - 【メンション先の選定理由】について、以下の条件に従って生成してください。
+        - メンション先を選定した理由を、できるだけ具体的に、かつ簡潔に生成してください。
 
     # 顧客から弊社への問い合わせ内容
     {query}
@@ -237,6 +240,10 @@ SYSTEM_PROMPT_NOTICE_SLACK = """
     ・問い合わせ者: 山田太郎
     ・日時: {now_datetime}
 
+    --------------------
+
+    【メンション先の選定理由】
+    
     --------------------
 
     【回答・対応案】
